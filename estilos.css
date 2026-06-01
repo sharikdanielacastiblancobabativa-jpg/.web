@@ -1,0 +1,53 @@
+div{
+display: flex;    
+flex-direction: row;
+background: #ae00ff;    
+border-radius: 2%;
+box-shadow:5px 5px 10px  #c68fe0 10;
+padding: 2px;
+
+}
+
+h1{
+    text-align: center;
+    color: antiquewhite;
+    font-family: cursive;
+}
+
+img{
+    width: 80px;
+}
+.imgtitulo{
+    padding: 15px;
+}
+
+.titulo{
+    text-align: center;
+    padding-left: 35%;
+    padding-right: 35%;
+}
+
+.menu{
+background-color: rgb(199, 142, 253);
+}
+
+.menu a{
+text-decoration: none;
+color: rgba(89, 1, 96, 0.741);
+display: block;
+padding: 10px;
+margin: 5px;
+
+}
+
+.menu ul{
+    list-style: none;
+}
+
+.menu{
+    position: relative;
+}
+
+.menu ul li a:hover{
+    background-color: rgb(255, 0, 242);
+}
